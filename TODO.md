@@ -1,0 +1,9 @@
+- [x] Edit lib/Pages/Login.dart: Add import 'package:flutter/services.dart'; and catch PlatformException in signIn() method to handle network errors.
+- [x] Edit lib/Pages/ForgotPassword.dart: Add import 'package:flutter/services.dart'; and catch PlatformException in resetPassword() method to handle network errors.
+- [ ] Test the changes by simulating no internet connection.
+- [ ] Fix Firebase Auth reCAPTCHA error for password reset:
+  - [x] Update firebase_auth version in pubspec.yaml to ^4.19.0.
+  - [x] Generate SHA-1 fingerprint for debug keystore using gradlew: SHA1: F5:07:EC:8A:50:A9:4D:72:56:31:91:9F:0E:BD:82:EC:71:07:E4:AF
+  - [x] Add SHA-1 to Firebase console and download updated google-services.json.
+  - [x] Enhance error handling in ForgotPassword.dart for reCAPTCHA issues.
+  - [x] Rebuild app and test password reset on device/emulator.

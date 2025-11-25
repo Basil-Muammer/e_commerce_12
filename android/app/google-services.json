@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1027743681534",
+    "project_id": "bloomly1",
+    "storage_bucket": "bloomly1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1027743681534:android:3e3cc57e9fcaa04ec34eaf",
+        "android_client_info": {
+          "package_name": "com.example.e_commerce_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqLWh8p0gYuQuqmCj1yxnmDdbvt87zdxI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+{
+    "continue.pauseTabAutocompleteOnBattery": false,
+    "workbench.sideBar.location": "left",
+    "editor.stickyTabStops": true,
+    "workbench.editor.wrapTabs": true,
+    "workbench.editor.titleScrollbarSizing": "default"
+}
